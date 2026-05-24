@@ -1,6 +1,4 @@
 # Environment
-.env
-.env.local
 .env.*.local
 *.env
 
@@ -35,7 +33,6 @@ coverage.xml
 instance/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -73,3 +70,4 @@ reports/*.pdf
 claude.md
 references/
 implementation_plan.md
+config.bat
