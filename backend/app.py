@@ -49,6 +49,8 @@ def create_app() -> Flask:
     # Create tables — import models so SQLAlchemy registers all table metadata
     with app.app_context():
         import backend.models  # noqa: F401
+import utils.transport
+import utils.session
         db.create_all()
 
     return app
